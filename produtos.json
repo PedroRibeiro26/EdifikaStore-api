@@ -35,7 +35,7 @@
     "id": 5,
     "title": "Argamassa AC-III 20kg",
     "description": "Alta aderência para porcelanatos grandes, fachadas e piscinas.",
-    "price": 36.90,
+    "price": 36.99,
     "thumbnail": "/img/argamassa-ac3.jpg",
     "category": "cimento-e-argamassa"
   },
@@ -43,7 +43,7 @@
     "id": 6,
     "title": "Rejunte Flexível Cinza 1kg",
     "description": "Rejunte para juntas de até 5mm, com proteção antimofo.",
-    "price": 12.90,
+    "price": 12.99,
     "thumbnail": "/img/rejunte.jpg",
     "category": "cimento-e-argamassa"
   },
@@ -51,7 +51,7 @@
     "id": 7,
     "title": "Cal Hidratada 20kg",
     "description": "Cal para reboco, pintura e argamassa de assentamento.",
-    "price": 21.90,
+    "price": 21.99,
     "thumbnail": "/img/cal.jpg",
     "category": "cimento-e-argamassa"
   },
@@ -67,7 +67,7 @@
     "id": 9,
     "title": "Tijolo Baiano 6 Furos (milheiro)",
     "description": "Tijolo cerâmico para vedação, com ótimo isolamento térmico.",
-    "price": 780.90,
+    "price": 780.99,
     "thumbnail": "/img/tijolo-baiano.jpg",
     "category": "alvenaria"
   },
@@ -91,7 +91,7 @@
     "id": 12,
     "title": "Vergalhão CA-50 10mm 12m",
     "description": "Barra de aço nervurada para vigas, pilares e lajes.",
-    "price": 72.90,
+    "price": 72.99,
     "thumbnail": "/img/vergalhao.jpg",
     "category": "alvenaria"
   },
@@ -99,7 +99,7 @@
     "id": 13,
     "title": "Tela Soldada Q92 2x3m",
     "description": "Tela de aço para lajes, pisos e contrapisos.",
-    "price": 89.90,
+    "price": 89.99,
     "thumbnail": "/img/tela-soldada.jpg",
     "category": "alvenaria"
   },
@@ -123,7 +123,7 @@
     "id": 16,
     "title": "Manta Asfáltica 3mm 10m",
     "description": "Impermeabilização de lajes, varandas e baldrames.",
-    "price": 269.90,
+    "price": 269.99,
     "thumbnail": "/img/manta-asfaltica.jpg",
     "category": "alvenaria"
   },
@@ -131,7 +131,7 @@
     "id": 17,
     "title": "Furadeira de Impacto 650W",
     "description": "Mandril de 13mm e velocidade variável, para madeira, metal e alvenaria.",
-    "price": 229.90,
+    "price": 229.99,
     "thumbnail": "/img/furadeira.jpg",
     "category": "ferramentas"
   },
@@ -147,7 +147,7 @@
     "id": 19,
     "title": "Esmerilhadeira Angular 4.1/2\" 820W",
     "description": "Para corte e desbaste de metal, pedra e cerâmica.",
-    "price": 199.90,
+    "price": 199.99,
     "thumbnail": "/img/esmerilhadeira.jpg",
     "category": "ferramentas"
   },
@@ -171,7 +171,7 @@
     "id": 22,
     "title": "Trena 5m Emborrachada",
     "description": "Fita de aço com trava e carcaça resistente a impactos.",
-    "price": 24.90,
+    "price": 24.99,
     "thumbnail": "/img/trena.jpg",
     "category": "ferramentas"
   },
@@ -187,7 +187,7 @@
     "id": 24,
     "title": "Carrinho de Mão 60L",
     "description": "Caçamba metálica reforçada com pneu e câmara de ar.",
-    "price": 189.90,
+    "price": 189.99,
     "thumbnail": "/img/carrinho.jpg",
     "category": "ferramentas"
   },
@@ -195,7 +195,7 @@
     "id": 25,
     "title": "Tinta Acrílica Branca 18L",
     "description": "Rende até 380m², acabamento fosco, uso interno e externo.",
-    "price": 289.90,
+    "price": 289.99,
     "thumbnail": "/img/tinta-branca.jpg",
     "category": "tintas"
   },
@@ -211,7 +211,7 @@
     "id": 27,
     "title": "Massa Corrida PVA 25kg",
     "description": "Para nivelar e corrigir paredes internas antes da pintura.",
-    "price": 74.90,
+    "price": 74.99,
     "thumbnail": "/img/massa-corrida.jpg",
     "category": "tintas"
   },
@@ -219,7 +219,7 @@
     "id": 28,
     "title": "Massa Acrílica 25kg",
     "description": "Para nivelar paredes externas e áreas úmidas.",
-    "price": 89.90,
+    "price": 89.99,
     "thumbnail": "/img/massa-acrilica.jpg",
     "category": "tintas"
   },
@@ -227,7 +227,7 @@
     "id": 29,
     "title": "Selador Acrílico 18L",
     "description": "Uniformiza a absorção da parede e economiza tinta.",
-    "price": 139.90,
+    "price": 139.99,
     "thumbnail": "/img/selador.jpg",
     "category": "tintas"
   },
@@ -251,7 +251,7 @@
     "id": 32,
     "title": "Pincel Trincha 2\"",
     "description": "Cerdas macias para esmaltes, vernizes e cantos.",
-    "price": 12.90,
+    "price": 12.99,
     "thumbnail": "/img/pincel.jpg",
     "category": "tintas"
   },
@@ -259,7 +259,7 @@
     "id": 33,
     "title": "Fio Flexível 2,5mm 100m",
     "description": "Cabo de cobre isolado, 750V, para instalações residenciais.",
-    "price": 249.90,
+    "price": 249.99,
     "thumbnail": "/img/fio-2-5.jpg",
     "category": "eletrica"
   },
@@ -267,7 +267,7 @@
     "id": 34,
     "title": "Fio Flexível 1,5mm 100m",
     "description": "Cabo de cobre para iluminação e circuitos de baixa carga.",
-    "price": 159.90,
+    "price": 159.99,
     "thumbnail": "/img/fio-1-5.jpg",
     "category": "eletrica"
   },
@@ -283,7 +283,7 @@
     "id": 36,
     "title": "Quadro de Distribuição 12 Disjuntores",
     "description": "Quadro de embutir com barramento e porta.",
-    "price": 119.90,
+    "price": 119.99,
     "thumbnail": "/img/quadro.jpg",
     "category": "eletrica"
   },
@@ -291,7 +291,7 @@
     "id": 37,
     "title": "Tomada 2P+T 10A com Placa",
     "description": "Tomada padrão NBR 14136 com placa 4x2.",
-    "price": 9.90,
+    "price": 9.99,
     "thumbnail": "/img/tomada.jpg",
     "category": "eletrica"
   },
@@ -323,7 +323,7 @@
     "id": 41,
     "title": "Caixa d'Água 1000L",
     "description": "Caixa de polietileno com tampa rosqueável, para uso residencial.",
-    "price": 489.90,
+    "price": 489.99,
     "thumbnail": "/img/caixa-dagua.jpg",
     "category": "hidraulica"
   },
@@ -339,7 +339,7 @@
     "id": 43,
     "title": "Tubo PVC Esgoto 100mm 6m",
     "description": "Tubo para esgoto sanitário e ventilação.",
-    "price": 89.90,
+    "price": 89.99,
     "thumbnail": "/img/tubo-esgoto.jpg",
     "category": "hidraulica"
   },
@@ -347,7 +347,7 @@
     "id": 44,
     "title": "Registro de Gaveta 3/4\"",
     "description": "Registro de bronze para controle de fluxo de água.",
-    "price": 42.90,
+    "price": 42.99,
     "thumbnail": "/img/registro.jpg",
     "category": "hidraulica"
   },
@@ -363,7 +363,7 @@
     "id": 46,
     "title": "Vaso Sanitário com Caixa Acoplada",
     "description": "Vaso branco com caixa e assento, acionamento duplo.",
-    "price": 449.00,
+    "price": 449.99,
     "thumbnail": "/img/vaso.jpg",
     "category": "hidraulica"
   },
@@ -371,7 +371,7 @@
     "id": 47,
     "title": "Cola PVC 175g",
     "description": "Adesivo para uniões de tubos e conexões soldáveis.",
-    "price": 14.90,
+    "price": 14.99,
     "thumbnail": "/img/cola-pvc.jpg",
     "category": "hidraulica"
   },
@@ -379,7 +379,7 @@
     "id": 48,
     "title": "Fita Veda Rosca 18mm x 50m",
     "description": "Vedação de roscas em conexões de água e gás.",
-    "price": 7.90,
+    "price": 7.99,
     "thumbnail": "/img/veda-rosca.jpg",
     "category": "hidraulica"
   }
