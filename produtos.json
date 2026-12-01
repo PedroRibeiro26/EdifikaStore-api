@@ -35,7 +35,7 @@
     "id": 5,
     "title": "Argamassa AC-III 20kg",
     "description": "Alta aderência para porcelanatos grandes, fachadas e piscinas.",
-    "price": 36.99,
+    "price": 36.90,
     "thumbnail": "/img/argamassa-ac3.jpg",
     "category": "cimento-e-argamassa"
   },
@@ -67,7 +67,7 @@
     "id": 9,
     "title": "Tijolo Baiano 6 Furos (milheiro)",
     "description": "Tijolo cerâmico para vedação, com ótimo isolamento térmico.",
-    "price": 799.90,
+    "price": 780.90,
     "thumbnail": "/img/tijolo-baiano.jpg",
     "category": "alvenaria"
   },
@@ -107,7 +107,7 @@
     "id": 14,
     "title": "Telha Cerâmica Romana",
     "description": "Telha para cobertura com boa durabilidade e conforto térmico.",
-    "price": 3.90,
+    "price": 3.99,
     "thumbnail": "/img/telha-ceramica.jpg",
     "category": "alvenaria"
   },
@@ -171,7 +171,7 @@
     "id": 22,
     "title": "Trena 5m Emborrachada",
     "description": "Fita de aço com trava e carcaça resistente a impactos.",
-    "price": 24.99,
+    "price": 24.90,
     "thumbnail": "/img/trena.jpg",
     "category": "ferramentas"
   },
@@ -179,7 +179,7 @@
     "id": 23,
     "title": "Nível de Alumínio 60cm",
     "description": "Nível com 3 bolhas para alinhamento e prumo.",
-    "price": 34.90,
+    "price": 34.99,
     "thumbnail": "/img/nivel.jpg",
     "category": "ferramentas"
   },
@@ -235,8 +235,152 @@
     "id": 30,
     "title": "Esmalte Sintético Brilhante 3,6L",
     "description": "Para madeira e metal, com secagem rápida.",
-    "price": 134.90,
+    "price": 134.99,
     "thumbnail": "/img/esmalte.jpg",
     "category": "tintas"
+  },
+  {
+    "id": 31,
+    "title": "Rolo de Lã 23cm com Cabo",
+    "description": "Rolo para pinturas com acabamento liso.",
+    "price": 19.99,
+    "thumbnail": "/img/rolo.jpg",
+    "category": "tintas"
+  },
+  {
+    "id": 32,
+    "title": "Pincel Trincha 2\"",
+    "description": "Cerdas macias para esmaltes, vernizes e cantos.",
+    "price": 12.90,
+    "thumbnail": "/img/pincel.jpg",
+    "category": "tintas"
+  },
+  {
+    "id": 33,
+    "title": "Fio Flexível 2,5mm 100m",
+    "description": "Cabo de cobre isolado, 750V, para instalações residenciais.",
+    "price": 249.90,
+    "thumbnail": "/img/fio-2-5.jpg",
+    "category": "eletrica"
+  },
+  {
+    "id": 34,
+    "title": "Fio Flexível 1,5mm 100m",
+    "description": "Cabo de cobre para iluminação e circuitos de baixa carga.",
+    "price": 159.90,
+    "thumbnail": "/img/fio-1-5.jpg",
+    "category": "eletrica"
+  },
+  {
+    "id": 35,
+    "title": "Disjuntor Monopolar 20A",
+    "description": "Proteção contra sobrecarga e curto-circuito.",
+    "price": 12.99,
+    "thumbnail": "/img/disjuntor.jpg",
+    "category": "eletrica"
+  },
+  {
+    "id": 36,
+    "title": "Quadro de Distribuição 12 Disjuntores",
+    "description": "Quadro de embutir com barramento e porta.",
+    "price": 119.90,
+    "thumbnail": "/img/quadro.jpg",
+    "category": "eletrica"
+  },
+  {
+    "id": 37,
+    "title": "Tomada 2P+T 10A com Placa",
+    "description": "Tomada padrão NBR 14136 com placa 4x2.",
+    "price": 9.90,
+    "thumbnail": "/img/tomada.jpg",
+    "category": "eletrica"
+  },
+  {
+    "id": 38,
+    "title": "Interruptor Simples com Placa",
+    "description": "Interruptor de 1 tecla, 10A, com placa 4x2.",
+    "price": 8.99,
+    "thumbnail": "/img/interruptor.jpg",
+    "category": "eletrica"
+  },
+  {
+    "id": 39,
+    "title": "Lâmpada LED Bulbo 9W",
+    "description": "Luz branca 6500K, bivolt, vida útil de 15.000 horas.",
+    "price": 9.59,
+    "thumbnail": "/img/lampada.jpg",
+    "category": "eletrica"
+  },
+  {
+    "id": 40,
+    "title": "Eletroduto Corrugado 3/4\" 50m",
+    "description": "Conduíte flexível para passagem de fios em paredes e lajes.",
+    "price": 74.99,
+    "thumbnail": "/img/eletroduto.jpg",
+    "category": "eletrica"
+  },
+  {
+    "id": 41,
+    "title": "Caixa d'Água 1000L",
+    "description": "Caixa de polietileno com tampa rosqueável, para uso residencial.",
+    "price": 489.90,
+    "thumbnail": "/img/caixa-dagua.jpg",
+    "category": "hidraulica"
+  },
+  {
+    "id": 42,
+    "title": "Tubo PVC Soldável 25mm 6m",
+    "description": "Tubo para água fria em instalações prediais.",
+    "price": 32.99,
+    "thumbnail": "/img/tubo-pvc.jpg",
+    "category": "hidraulica"
+  },
+  {
+    "id": 43,
+    "title": "Tubo PVC Esgoto 100mm 6m",
+    "description": "Tubo para esgoto sanitário e ventilação.",
+    "price": 89.90,
+    "thumbnail": "/img/tubo-esgoto.jpg",
+    "category": "hidraulica"
+  },
+  {
+    "id": 44,
+    "title": "Registro de Gaveta 3/4\"",
+    "description": "Registro de bronze para controle de fluxo de água.",
+    "price": 42.90,
+    "thumbnail": "/img/registro.jpg",
+    "category": "hidraulica"
+  },
+  {
+    "id": 45,
+    "title": "Torneira de Jardim 1/2\"",
+    "description": "Torneira metálica cromada para áreas externas.",
+    "price": 19.99,
+    "thumbnail": "/img/torneira.jpg",
+    "category": "hidraulica"
+  },
+  {
+    "id": 46,
+    "title": "Vaso Sanitário com Caixa Acoplada",
+    "description": "Vaso branco com caixa e assento, acionamento duplo.",
+    "price": 449.00,
+    "thumbnail": "/img/vaso.jpg",
+    "category": "hidraulica"
+  },
+  {
+    "id": 47,
+    "title": "Cola PVC 175g",
+    "description": "Adesivo para uniões de tubos e conexões soldáveis.",
+    "price": 14.90,
+    "thumbnail": "/img/cola-pvc.jpg",
+    "category": "hidraulica"
+  },
+  {
+    "id": 48,
+    "title": "Fita Veda Rosca 18mm x 50m",
+    "description": "Vedação de roscas em conexões de água e gás.",
+    "price": 7.90,
+    "thumbnail": "/img/veda-rosca.jpg",
+    "category": "hidraulica"
   }
 ]
