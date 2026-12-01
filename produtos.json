@@ -1,0 +1,242 @@
+[
+  {
+    "id": 1,
+    "title": "Cimento CP II 50kg",
+    "description": "Cimento Portland composto para obras em geral, alvenaria, lajes e concreto.",
+    "price": 38.99,
+    "thumbnail": "/img/cimento-cp2.jpg",
+    "category": "cimento-e-argamassa"
+  },
+  {
+    "id": 2,
+    "title": "Cimento CP V ARI 50kg",
+    "description": "Alta resistência inicial, ideal para pré-moldados e desforma rápida.",
+    "price": 44.99,
+    "thumbnail": "/img/cimento-cp5.jpg",
+    "category": "cimento-e-argamassa"
+  },
+  {
+    "id": 3,
+    "title": "Argamassa AC-I 20kg",
+    "description": "Para assentamento de cerâmica em áreas internas secas.",
+    "price": 14.99,
+    "thumbnail": "/img/argamassa-ac1.jpg",
+    "category": "cimento-e-argamassa"
+  },
+  {
+    "id": 4,
+    "title": "Argamassa AC-II 20kg",
+    "description": "Para assentamento de porcelanato e cerâmica em áreas internas e externas.",
+    "price": 24.59,
+    "thumbnail": "/img/argamassa-ac2.jpg",
+    "category": "cimento-e-argamassa"
+  },
+  {
+    "id": 5,
+    "title": "Argamassa AC-III 20kg",
+    "description": "Alta aderência para porcelanatos grandes, fachadas e piscinas.",
+    "price": 36.99,
+    "thumbnail": "/img/argamassa-ac3.jpg",
+    "category": "cimento-e-argamassa"
+  },
+  {
+    "id": 6,
+    "title": "Rejunte Flexível Cinza 1kg",
+    "description": "Rejunte para juntas de até 5mm, com proteção antimofo.",
+    "price": 12.90,
+    "thumbnail": "/img/rejunte.jpg",
+    "category": "cimento-e-argamassa"
+  },
+  {
+    "id": 7,
+    "title": "Cal Hidratada 20kg",
+    "description": "Cal para reboco, pintura e argamassa de assentamento.",
+    "price": 21.90,
+    "thumbnail": "/img/cal.jpg",
+    "category": "cimento-e-argamassa"
+  },
+  {
+    "id": 8,
+    "title": "Areia Média 20kg",
+    "description": "Areia lavada para argamassas, reboco e concreto.",
+    "price": 9.99,
+    "thumbnail": "/img/areia.jpg",
+    "category": "cimento-e-argamassa"
+  },
+  {
+    "id": 9,
+    "title": "Tijolo Baiano 6 Furos (milheiro)",
+    "description": "Tijolo cerâmico para vedação, com ótimo isolamento térmico.",
+    "price": 799.90,
+    "thumbnail": "/img/tijolo-baiano.jpg",
+    "category": "alvenaria"
+  },
+  {
+    "id": 10,
+    "title": "Bloco de Concreto 14x19x39",
+    "description": "Bloco de vedação para paredes, resistente e de fácil assentamento.",
+    "price": 4.89,
+    "thumbnail": "/img/bloco-concreto.jpg",
+    "category": "alvenaria"
+  },
+  {
+    "id": 11,
+    "title": "Bloco Cerâmico Estrutural 14x19x29",
+    "description": "Bloco para alvenaria estrutural com alta resistência.",
+    "price": 3.29,
+    "thumbnail": "/img/bloco-ceramico.jpg",
+    "category": "alvenaria"
+  },
+  {
+    "id": 12,
+    "title": "Vergalhão CA-50 10mm 12m",
+    "description": "Barra de aço nervurada para vigas, pilares e lajes.",
+    "price": 72.90,
+    "thumbnail": "/img/vergalhao.jpg",
+    "category": "alvenaria"
+  },
+  {
+    "id": 13,
+    "title": "Tela Soldada Q92 2x3m",
+    "description": "Tela de aço para lajes, pisos e contrapisos.",
+    "price": 89.90,
+    "thumbnail": "/img/tela-soldada.jpg",
+    "category": "alvenaria"
+  },
+  {
+    "id": 14,
+    "title": "Telha Cerâmica Romana",
+    "description": "Telha para cobertura com boa durabilidade e conforto térmico.",
+    "price": 3.90,
+    "thumbnail": "/img/telha-ceramica.jpg",
+    "category": "alvenaria"
+  },
+  {
+    "id": 15,
+    "title": "Laje Pré-Moldada Treliçada",
+    "description": "Vigota treliçada para lajes de pisos e coberturas (preço por metro).",
+    "price": 18.59,
+    "thumbnail": "/img/laje.jpg",
+    "category": "alvenaria"
+  },
+  {
+    "id": 16,
+    "title": "Manta Asfáltica 3mm 10m",
+    "description": "Impermeabilização de lajes, varandas e baldrames.",
+    "price": 269.90,
+    "thumbnail": "/img/manta-asfaltica.jpg",
+    "category": "alvenaria"
+  },
+  {
+    "id": 17,
+    "title": "Furadeira de Impacto 650W",
+    "description": "Mandril de 13mm e velocidade variável, para madeira, metal e alvenaria.",
+    "price": 229.90,
+    "thumbnail": "/img/furadeira.jpg",
+    "category": "ferramentas"
+  },
+  {
+    "id": 18,
+    "title": "Parafusadeira a Bateria 12V",
+    "description": "Com 2 baterias, 20 níveis de torque e carregador bivolt.",
+    "price": 319.99,
+    "thumbnail": "/img/parafusadeira.jpg",
+    "category": "ferramentas"
+  },
+  {
+    "id": 19,
+    "title": "Esmerilhadeira Angular 4.1/2\" 820W",
+    "description": "Para corte e desbaste de metal, pedra e cerâmica.",
+    "price": 199.90,
+    "thumbnail": "/img/esmerilhadeira.jpg",
+    "category": "ferramentas"
+  },
+  {
+    "id": 20,
+    "title": "Serra Circular 7.1/4\" 1400W",
+    "description": "Serra para cortes retos em madeira, com guia paralela.",
+    "price": 349.99,
+    "thumbnail": "/img/serra-circular.jpg",
+    "category": "ferramentas"
+  },
+  {
+    "id": 21,
+    "title": "Martelo Unha 27mm",
+    "description": "Cabo de fibra com empunhadura emborrachada.",
+    "price": 39.99,
+    "thumbnail": "/img/martelo.jpg",
+    "category": "ferramentas"
+  },
+  {
+    "id": 22,
+    "title": "Trena 5m Emborrachada",
+    "description": "Fita de aço com trava e carcaça resistente a impactos.",
+    "price": 24.99,
+    "thumbnail": "/img/trena.jpg",
+    "category": "ferramentas"
+  },
+  {
+    "id": 23,
+    "title": "Nível de Alumínio 60cm",
+    "description": "Nível com 3 bolhas para alinhamento e prumo.",
+    "price": 34.90,
+    "thumbnail": "/img/nivel.jpg",
+    "category": "ferramentas"
+  },
+  {
+    "id": 24,
+    "title": "Carrinho de Mão 60L",
+    "description": "Caçamba metálica reforçada com pneu e câmara de ar.",
+    "price": 189.90,
+    "thumbnail": "/img/carrinho.jpg",
+    "category": "ferramentas"
+  },
+  {
+    "id": 25,
+    "title": "Tinta Acrílica Branca 18L",
+    "description": "Rende até 380m², acabamento fosco, uso interno e externo.",
+    "price": 289.90,
+    "thumbnail": "/img/tinta-branca.jpg",
+    "category": "tintas"
+  },
+  {
+    "id": 26,
+    "title": "Tinta Acrílica Premium Acetinada 3,6L",
+    "description": "Acabamento acetinado, lavável e com alta cobertura.",
+    "price": 119.99,
+    "thumbnail": "/img/tinta-acetinada.jpg",
+    "category": "tintas"
+  },
+  {
+    "id": 27,
+    "title": "Massa Corrida PVA 25kg",
+    "description": "Para nivelar e corrigir paredes internas antes da pintura.",
+    "price": 74.90,
+    "thumbnail": "/img/massa-corrida.jpg",
+    "category": "tintas"
+  },
+  {
+    "id": 28,
+    "title": "Massa Acrílica 25kg",
+    "description": "Para nivelar paredes externas e áreas úmidas.",
+    "price": 89.90,
+    "thumbnail": "/img/massa-acrilica.jpg",
+    "category": "tintas"
+  },
+  {
+    "id": 29,
+    "title": "Selador Acrílico 18L",
+    "description": "Uniformiza a absorção da parede e economiza tinta.",
+    "price": 139.90,
+    "thumbnail": "/img/selador.jpg",
+    "category": "tintas"
+  },
+  {
+    "id": 30,
+    "title": "Esmalte Sintético Brilhante 3,6L",
+    "description": "Para madeira e metal, com secagem rápida.",
+    "price": 134.90,
+    "thumbnail": "/img/esmalte.jpg",
+    "category": "tintas"
+  }
+]
